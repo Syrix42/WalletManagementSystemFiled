@@ -1,0 +1,33 @@
+[LOG Type : Emailing] ,[Time : 9/9/2025 10:01:07 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/9/2025 10:03:05 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/9/2025 10:04:02 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/10/2025 11:41:43 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/10/2025 11:50:04 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/11/2025 2:58:46 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/11/2025 2:59:27 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/11/2025 6:13:01 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 1:28:26 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 2:15:41 PM ] , [Destination : lmalky350@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 3:26:34 PM ] , [Destination : lmalky350@gmail.com] , [Result : False] ,[Exception : Mailbox unavailable. The server response was: 5.7.1 Sending usage of this domain has reached its limit.]
+[LOG Type : Emailing] ,[Time : 9/14/2025 3:34:33 PM ] , [Destination : lmalky350@gmail.com] , [Result : False] ,[Exception : Mailbox unavailable. The server response was: 5.7.1 Sending from domain demomailtrap.co is not allowed]
+[LOG Type : Emailing] ,[Time : 9/14/2025 3:37:15 PM ] , [Destination : lmalky350@gmail.com] , [Result : False] ,[Exception : Transaction failed. The server response was: 5.7.1 Demo domains can only be used to send emails to account owners. You can only send testing emails to your own email address.]
+[LOG Type : Emailing] ,[Time : 9/14/2025 3:38:24 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 12:10:22 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[TX 0b702c71-eeb7-40ce-9937-54818ab40653] Marked Resolved at 9/14/2025 12:10:30 PM.
+[LOG Type : Emailing] ,[Time : 9/14/2025 12:14:29 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[TX 43073e51-c975-40fd-a0e4-10df0755daef] Marked Failed at 9/14/2025 12:14:48 PM. Reason: Destination wallet not found: :0300018695467745
+[TX 43073e51-c975-40fd-a0e4-10df0755daef] Critical handler TransferFundsAsync failed: System.InvalidOperationException: Destination wallet not found: :0300018695467745
+   at TransactionHandlers.TransferFundsAsync(Object sender, TransactionEventArgs e) in C:\Users\ASUS\source\repos\WalletSimulation\WalletSimulation\Program.cs:line 769
+   at TransactionHandlers.TransferFundsAsync(Object sender, TransactionEventArgs e) in C:\Users\ASUS\source\repos\WalletSimulation\WalletSimulation\Program.cs:line 820
+   at TransactionManager.OnTransactionAsync(TransactionEventArgs e) in C:\Users\ASUS\source\repos\WalletSimulation\WalletSimulation\Program.cs:line 577
+[TX 5b1c0afe-c844-4abf-9c41-3ed25ffc19b6] Marked Failed at 9/14/2025 12:20:04 PM. Reason: 2FA verification failed.
+[TX 5b1c0afe-c844-4abf-9c41-3ed25ffc19b6] Critical handler VerificationProcess failed: System.UnauthorizedAccessException: 2FA verification failed.
+   at TransactionHandlers.VerificationProcess(Object sender, TransactionEventArgs e) in C:\Users\ASUS\source\repos\WalletSimulation\WalletSimulation\Program.cs:line 738
+   at TransactionManager.OnTransactionAsync(TransactionEventArgs e) in C:\Users\ASUS\source\repos\WalletSimulation\WalletSimulation\Program.cs:line 577
+[LOG Type : Emailing] ,[Time : 9/14/2025 12:20:07 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 5:28:23 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 5:29:03 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 5:32:43 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/14/2025 5:42:29 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/15/2025 12:41:39 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
+[LOG Type : Emailing] ,[Time : 9/15/2025 1:29:38 PM ] , [Destination : s3yrix@gmail.com] , [Result : True] ,[Exception : ]
